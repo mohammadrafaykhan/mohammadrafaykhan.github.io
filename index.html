@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammad Rafay Khan | Full Stack Cloud, IoT &amp; Computer Vision Engineer</title>
+<meta name="description" content="Full stack cloud, IoT and computer vision engineer. Device fleets, edge machine learning and visual inspection, deployed with Bicep, tested, and verified on live Azure. Open to full-time, contract, freelance, consulting and research work.">
+<meta name="theme-color" content="#060a14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohammad Rafay Khan | Full Stack Cloud, IoT &amp; Computer Vision Engineer">
+<meta property="og:description" content="Device fleets, edge machine learning and visual inspection on Azure. Open to full-time, contract, freelance, consulting and research work.">
+<script>try{if(localStorage.theme==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name=theme-color]').content='#f6f9ff'}}catch{}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Inter:wght@400..800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mohammad Rafay Khan","jobTitle":"Full Stack Cloud, IoT & Computer Vision Engineer","sameAs":["https://github.com/mohammadrafaykhan","https://www.linkedin.com/in/mohammadrafaykhan"],"alumniOf":{"@type":"CollegeOrUniversity","name":"NED University of Engineering and Technology"},"knowsAbout":["Azure IoT Hub","Azure IoT Edge","Computer Vision","Edge machine learning","Bicep"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <a class="brand" href="#top"><b aria-hidden="true">MR</b><span>Mohammad Rafay Khan</span></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#case">Case study</a><a href="#roles">Roles</a><a href="#engage">Hire me</a><a href="#contact">Contact</a></nav>
+  <button class="btn line round" type="button" id="theme" aria-label="Switch to day mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.500 14.500A8.500 8.500 0 0 1 9.500 3.500a8.500 8.500 0 1 0 11 11z"/></svg></button>
+  <a class="btn line round" href="https://www.linkedin.com/in/mohammadrafaykhan" target="_blank" rel="noopener" aria-label="LinkedIn"><img class="gh" src="assets/logos/linkedin.svg" alt=""></a>
+  <a class="btn fill" href="https://github.com/mohammadrafaykhan" target="_blank" rel="noopener" aria-label="GitHub"><img class="gh" src="assets/logos/github.svg" alt="">GitHub</a>
+</header>
+<main id="main">
+<section class="hero" id="top">
+  <div>
+    <p class="eyebrow">Full Stack Cloud, IoT &amp; Computer Vision Engineer</p>
+    <h1>I connect machines to Azure and <em>teach them to see.</em></h1>
+    <p class="lead">I’m Mohammad Rafay Khan, an engineer who builds <mark>secure device fleets</mark>, machine learning that runs at the edge, and visual inspection that works on an ordinary CPU.</p>
+    <div class="actions"><a class="btn fill" href="#work">See my work</a><a class="btn line" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="card3"><figure class="inspect" id="inspect">
+    <div class="stage">
+      <img id="photo" src="assets/bent-photo.webp" width="1400" height="860" alt="Circuit board with one sensor bent out of place" fetchpriority="high">
+      <img id="heat" src="assets/bent-heat.webp" width="1400" height="860" alt="The same board with the model’s heatmap over the bent sensor">
+      <span class="tag left">Photo</span><span class="tag right">What the model sees</span>
+      <div class="bar" aria-hidden="true"></div>
+      <input id="slide" type="range" min="0" max="100" value="50" aria-label="Compare the photo with the model’s heatmap">
+    </div>
+    <figcaption>
+      <div class="picks" role="group" aria-label="Choose a defect">
+        <button type="button" data-k="bent" aria-pressed="true">Bent part</button>
+        <button type="button" data-k="missing" aria-pressed="false">Missing parts</button>
+        <button type="button" data-k="scratch" aria-pressed="false">Scratch</button>
+      </div>
+      <p id="score" aria-live="polite">Rejected: score 24.7, limit 14.8</p>
+    </figcaption>
+  </figure>
+    <span class="chip c1"><img src="assets/logos/azure.svg" alt="">Azure</span><span class="chip c2"><img src="assets/logos/iot-hub.svg" alt="">IoT Hub</span><span class="chip c3"><img src="assets/logos/onnx.svg" alt="">ONNX</span><span class="chip c4"><img src="assets/logos/python.svg" alt="">Python</span>
+  </div>
+</section>
+<section class="dots">
+  <h2 class="sr">Edge to cloud</h2>
+  <canvas id="dots" aria-hidden="true"></canvas>
+  <p>What I build for teams</p>
+  <p class="spin"><span id="spin">Device provisioning</span></p>
+</section>
+<section class="marq" aria-label="Tools I work with"><p>Tools I work with</p><div><ul><li><i><img src="assets/logos/iot-hub.svg" alt=""></i>IoT Hub</li><li><i><img src="assets/logos/iot-edge.svg" alt=""></i>IoT Edge</li><li><i><img src="assets/logos/dps.svg" alt=""></i>Device Provisioning Service</li><li><i><img src="assets/logos/functions.svg" alt=""></i>Azure Functions</li><li><i><img src="assets/logos/event-hubs.svg" alt=""></i>Event Hubs</li><li><i><img src="assets/logos/event-grid.svg" alt=""></i>Event Grid</li><li><i><img src="assets/logos/key-vault.svg" alt=""></i>Key Vault</li><li><i><img src="assets/logos/managed-identity.svg" alt=""></i>Managed Identities</li><li><i><img src="assets/logos/container-registry.svg" alt=""></i>Container Registry</li><li><i><img src="assets/logos/monitor.svg" alt=""></i>Azure Monitor</li><li><i><img src="assets/logos/bicep.svg" alt=""></i>Bicep</li><li><i><img src="assets/logos/docker.svg" alt=""></i>Docker</li><li><i><img src="assets/logos/pytorch.svg" alt=""></i>PyTorch</li><li><i><img src="assets/logos/opencv.svg" alt=""></i>OpenCV</li><li><i><img src="assets/logos/yolo.svg" alt=""></i>YOLO</li><li><i><img src="assets/logos/onnx.svg" alt=""></i>ONNX Runtime</li><li><i class="wide"><img src="assets/logos/openvino.svg" alt="OpenVINO"></i></li><li><i><img src="assets/logos/fastapi.svg" alt=""></i>FastAPI</li><li><i><img src="assets/logos/scikitlearn.svg" alt=""></i>scikit-learn</li><li><i><img src="assets/logos/githubactions.svg" alt=""></i>GitHub Actions</li><li><i><img src="assets/logos/python.svg" alt=""></i>Python</li></ul><ul aria-hidden="true"><li><i><img src="assets/logos/iot-hub.svg" alt=""></i>IoT Hub</li><li><i><img src="assets/logos/iot-edge.svg" alt=""></i>IoT Edge</li><li><i><img src="assets/logos/dps.svg" alt=""></i>Device Provisioning Service</li><li><i><img src="assets/logos/functions.svg" alt=""></i>Azure Functions</li><li><i><img src="assets/logos/event-hubs.svg" alt=""></i>Event Hubs</li><li><i><img src="assets/logos/event-grid.svg" alt=""></i>Event Grid</li><li><i><img src="assets/logos/key-vault.svg" alt=""></i>Key Vault</li><li><i><img src="assets/logos/managed-identity.svg" alt=""></i>Managed Identities</li><li><i><img src="assets/logos/container-registry.svg" alt=""></i>Container Registry</li><li><i><img src="assets/logos/monitor.svg" alt=""></i>Azure Monitor</li><li><i><img src="assets/logos/bicep.svg" alt=""></i>Bicep</li><li><i><img src="assets/logos/docker.svg" alt=""></i>Docker</li><li><i><img src="assets/logos/pytorch.svg" alt=""></i>PyTorch</li><li><i><img src="assets/logos/opencv.svg" alt=""></i>OpenCV</li><li><i><img src="assets/logos/yolo.svg" alt=""></i>YOLO</li><li><i><img src="assets/logos/onnx.svg" alt=""></i>ONNX Runtime</li><li><i class="wide"><img src="assets/logos/openvino.svg" alt="OpenVINO"></i></li><li><i><img src="assets/logos/fastapi.svg" alt=""></i>FastAPI</li><li><i><img src="assets/logos/scikitlearn.svg" alt=""></i>scikit-learn</li><li><i><img src="assets/logos/githubactions.svg" alt=""></i>GitHub Actions</li><li><i><img src="assets/logos/python.svg" alt=""></i>Python</li></ul></div></section>
+<section class="about" id="about">
+  <div class="split me"><img class="portrait" src="assets/portrait.webp" width="700" height="875" loading="lazy" alt="Mohammad Rafay Khan in a dark suit"><div><p class="eyebrow">About</p><h2>Built in code. <em>Proven live.</em></h2>
+  <p id="lit">I’m an electronics engineer by degree and a software engineer by profession, so I like problems that start with a physical machine and end with a decision someone can act on. I define infrastructure in code, give each identity only the access it needs, and report the misses along with the wins.</p></div></div>
+  <div class="facts"><dl>
+    <div><dt>4</dt><dd>Azure IoT systems deployed to live Azure, verified, then torn down</dd></div>
+    <div><dt>0.982</dt><dd>image AUROC for defect detection, trained only on good parts</dd></div>
+    <div><dt>441</dt><dd>automated tests across five public projects, all with CI</dd></div>
+    <div><dt>20</dt><dd>written architecture decisions you can read before you talk to me</dd></div>
+  </dl></div>
+</section>
+<section id="work">
+  <p class="eyebrow">Selected work</p><h2>Six projects. <em>Look inside.</em></h2>
+  <p class="sub">Pick a view to preview a project, or the arrow to open it. The code is public, and the IoT projects run on simulated factory presses against real Azure services.</p>
+  <div class="files"><article class="file" data-title="Edge ML on Azure IoT Edge">
+  <div class="top"><i></i><i></i><i></i><span class="tab">edge-ml</span><span class="count">azure iot</span></div>
+  <div class="mid"><div class="canvas"><div class="layer">
+      <h4>Share of faults caught, before and after the rollout</h4>
+      <div class="bars two">
+        <p>Bearing</p><div><i style="--w:100%">1.00</i><i class="b" style="--w:100%">1.00</i></div>
+        <p>Overheating</p><div><i class="miss" style="--w:4%"><span>0.04</span></i><i class="b" style="--w:100%">1.00</i></div>
+        <p>Jam</p><div><i style="--w:92%">0.92</i><i class="b" style="--w:100%">1.00</i></div>
+      </div>
+      <p class="note">Grey is model v1 (Isolation Forest), blue is v2 (One-Class SVM). Both gave zero false alerts per press per day in evaluation.</p>
+    </div><div class="layer" hidden><img loading="lazy" class="arch" src="assets/arch-edge.svg" alt="Edge ML: architecture"></div><div class="layer" hidden><img loading="lazy" class="run" src="assets/run-edge.webp" alt="Edge ML: output from the live run"></div></div><div class="layers" role="group" aria-label="Edge ML on Azure IoT Edge: choose a view"><p>Views</p><button type="button" data-l="0" aria-pressed="true">Results</button><button type="button" data-l="1" aria-pressed="false">Architecture</button><button type="button" data-l="2" aria-pressed="false">Live run</button></div></div>
+  <ul class="logos"><li><i><img src="assets/logos/iot-edge.svg" alt=""></i>IoT Edge</li><li><i><img src="assets/logos/iot-hub.svg" alt=""></i>IoT Hub</li><li><i><img src="assets/logos/onnx.svg" alt=""></i>ONNX Runtime</li><li><i><img src="assets/logos/scikitlearn.svg" alt=""></i>scikit-learn</li><li><i><img src="assets/logos/docker.svg" alt=""></i>Docker</li><li><i><img src="assets/logos/container-registry.svg" alt=""></i>Container Registry</li><li><i><img src="assets/logos/bicep.svg" alt=""></i>Bicep</li></ul>
+  <div class="foot"><div><h3>Edge ML on Azure IoT Edge</h3><p>Anomaly detection beside the machine, even when the uplink is down.</p></div><button type="button" class="open" aria-label="Open Edge ML on Azure IoT Edge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+  <div class="more" hidden>
+      
+      <p>Anomaly detection that runs beside the machine. Raw sensor data stays on the device, and only alerts and one-minute summaries reach the cloud. When the uplink fails, detection carries on.</p>
+      <ul>
+        <li>Raised a bearing fault alert 37 seconds after the fault began, and named the signals behind it.</li>
+        <li>Replaced a model with a blind spot over the air in about 2 minutes, then rolled it back.</li>
+        <li>Lost no readings in a 5.5 minute outage. The alert was delivered ahead of the queued summaries.</li>
+      </ul>
+      <p class="stack">IoT Edge 1.6, ONNX Runtime, scikit-learn, Docker, Container Registry, Bicep</p>
+      <p><a class="btn fill" href="https://github.com/mohammadrafaykhan/azure-iot-edge-ml" target="_blank" rel="noopener"><img class="gh" src="assets/logos/github.svg" alt="">Code on GitHub</a></p></div>
+</article><article class="file" data-title="Visual defect detection">
+  <div class="top"><i></i><i></i><i></i><span class="tab">defect-detection</span><span class="count">vision</span></div>
+  <div class="mid"><div class="canvas"><div class="layer" hidden>
+      <h4>Time to inspect one photo on a laptop CPU</h4>
+      <div class="bars">
+        <p>PyTorch</p><div><i style="--w:100%">145 ms</i></div>
+        <p>ONNX Runtime</p><div><i style="--w:58%">84 ms</i></div>
+        <p>OpenVINO</p><div><i style="--w:41%">59 ms</i></div>
+        <p>OpenVINO INT8</p><div><i class="b" style="--w:30%">44 ms</i></div>
+      </div>
+      <p class="note">Median model time on an Intel Core i7-10850H. INT8 lowers the localisation score from 0.905 to 0.885.</p>
+    </div><div class="layer" hidden><img loading="lazy" class="arch" src="assets/arch-defects.svg" alt="Visual defect detection: architecture"></div><div class="layer"><img class="run" src="assets/run-defects.webp" alt="Visual defect detection: demo"></div></div><div class="layers" role="group" aria-label="Visual defect detection: choose a view"><p>Views</p><button type="button" data-l="0" aria-pressed="false">Results</button><button type="button" data-l="1" aria-pressed="false">Architecture</button><button type="button" data-l="2" aria-pressed="true">Demo screen</button></div></div>
+  <ul class="logos"><li><i><img src="assets/logos/pytorch.svg" alt=""></i>PyTorch</li><li><i><img src="assets/logos/onnx.svg" alt=""></i>ONNX Runtime</li><li><i class="wide"><img src="assets/logos/openvino.svg" alt="OpenVINO"></i></li><li><i><img src="assets/logos/fastapi.svg" alt=""></i>FastAPI</li><li><i><img src="assets/logos/docker.svg" alt=""></i>Docker</li><li><i><img src="assets/logos/python.svg" alt=""></i>Python</li></ul>
+  <div class="foot"><div><h3>Visual defect detection</h3><p>Learns from good parts only, then finds and shows the defect.</p></div><button type="button" class="open" aria-label="Open Visual defect detection"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+  <div class="more" hidden>
+      
+      <p>Factories have thousands of photos of good parts and few of each defect. This system learns what good looks like from 724 photos, rejects anything that doesn’t match, and shows where the problem is.</p>
+      <ul>
+        <li>Caught 81 of 100 defective boards and wrongly rejected 2 of 101 good ones on the VisA test set.</li>
+        <li>Error analysis cut missed defects from 56 to 19. The remaining misses are mostly very small.</li>
+        <li>Ships as a FastAPI service in a container, with no GPU and no PyTorch needed to run it.</li>
+      </ul>
+      <p class="stack">PatchCore, PyTorch, ONNX, OpenVINO INT8, FastAPI, Docker</p>
+      <p><a class="btn fill" href="https://github.com/mohammadrafaykhan/visual-defect-detection" target="_blank" rel="noopener"><img class="gh" src="assets/logos/github.svg" alt="">Code on GitHub</a></p></div>
+</article><article class="file" data-title="Zero-touch fleet provisioning">
+  <div class="top"><i></i><i></i><i></i><span class="tab">fleet-provisioning</span><span class="count">azure iot</span></div>
+  <div class="mid"><div class="canvas"><div class="layer">
+      <h4>Measured on live Azure</h4>
+      <dl class="times">
+        <div><dt>6 s</dt><dd>for five new devices to register and connect</dd></div>
+        <div><dt>4 s</dt><dd>for a device to recover by itself after its certificate changed</dd></div>
+        <div><dt>3 s</dt><dd>to bring a revoked device back into service</dd></div>
+      </dl>
+    </div><div class="layer" hidden><img loading="lazy" class="arch" src="assets/arch-provisioning.svg" alt="Fleet provisioning: architecture"></div><div class="layer" hidden><img loading="lazy" class="run" src="assets/run-provisioning.webp" alt="Fleet provisioning: certificate rotation in the live run"></div></div><div class="layers" role="group" aria-label="Zero-touch fleet provisioning: choose a view"><p>Views</p><button type="button" data-l="0" aria-pressed="true">Results</button><button type="button" data-l="1" aria-pressed="false">Architecture</button><button type="button" data-l="2" aria-pressed="false">Live run</button></div></div>
+  <ul class="logos"><li><i><img src="assets/logos/dps.svg" alt=""></i>Device Provisioning Service</li><li><i><img src="assets/logos/iot-hub.svg" alt=""></i>IoT Hub</li><li><i><img src="assets/logos/managed-identity.svg" alt=""></i>Managed Identities</li><li><i><img src="assets/logos/bicep.svg" alt=""></i>Bicep</li><li><i><img src="assets/logos/python.svg" alt=""></i>Python</li></ul>
+  <div class="foot"><div><h3>Zero-touch fleet provisioning</h3><p>Devices register themselves on first boot, with no shared keys.</p></div><button type="button" class="open" aria-label="Open Zero-touch fleet provisioning"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+  <div class="more" hidden>
+      
+      <p>A device ships with only its certificate chain. On first boot it finds its hub, registers itself and starts work, with no shared keys or connection strings anywhere.</p>
+      <ul>
+        <li>Three-level certificate authority, with an enrolment group for the whole fleet.</li>
+        <li>One command revokes a lost device. The hub drops its live session within seconds.</li>
+        <li>Certificate rotation needs no operator step on the cloud side.</li>
+      </ul>
+      <p class="stack">Device Provisioning Service, IoT Hub, X.509 PKI, Entra ID, Bicep, Python</p>
+      <p><a class="btn fill" href="https://github.com/mohammadrafaykhan/azure-iot-fleet-provisioning" target="_blank" rel="noopener"><img class="gh" src="assets/logos/github.svg" alt="">Code on GitHub</a></p></div>
+</article><article class="file" data-title="Telemetry routing and alerting">
+  <div class="top"><i></i><i></i><i></i><span class="tab">telemetry-alerting</span><span class="count">azure iot</span></div>
+  <div class="mid"><div class="canvas"><div class="layer">
+      <h4>One alert, from first warning to repair</h4>
+      <ol class="steps">
+        <li><b>Raised</b> Vibration and temperature pass the warning limit</li>
+        <li class="hot"><b>Escalated</b> The press keeps wearing and turns critical</li>
+        <li><b>Maintained</b> The operator calls maintenance from the cloud</li>
+        <li class="ok"><b>Cleared</b> Readings return to normal and the alerts close</li>
+      </ol>
+    </div><div class="layer" hidden><img loading="lazy" class="arch" src="assets/arch-telemetry.svg" alt="Telemetry routing: architecture"></div><div class="layer" hidden><img loading="lazy" class="run" src="assets/run-telemetry.webp" alt="Telemetry routing: alert lifecycle in the live run"></div></div><div class="layers" role="group" aria-label="Telemetry routing and alerting: choose a view"><p>Views</p><button type="button" data-l="0" aria-pressed="true">Results</button><button type="button" data-l="1" aria-pressed="false">Architecture</button><button type="button" data-l="2" aria-pressed="false">Live run</button></div></div>
+  <ul class="logos"><li><i><img src="assets/logos/iot-hub.svg" alt=""></i>IoT Hub</li><li><i><img src="assets/logos/event-hubs.svg" alt=""></i>Event Hubs</li><li><i><img src="assets/logos/functions.svg" alt=""></i>Azure Functions</li><li><i><img src="assets/logos/event-grid.svg" alt=""></i>Event Grid</li><li><i><img src="assets/logos/monitor.svg" alt=""></i>Azure Monitor</li><li><i><img src="assets/logos/bicep.svg" alt=""></i>Bicep</li></ul>
+  <div class="foot"><div><h3>Telemetry routing and alerting</h3><p>Alerts people can trust, and early warning when a device goes quiet.</p></div><button type="button" class="open" aria-label="Open Telemetry routing and alerting"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+  <div class="more" hidden>
+      
+      <p>An event-driven pipeline that archives every message, raises alerts people can trust, and knows when a device has gone quiet.</p>
+      <ul>
+        <li>Vibration alerts follow ISO 10816 zones, with debounce and hysteresis so they don’t flap.</li>
+        <li>Detected a stopped device and raised an offline alert after 2.3 minutes.</li>
+        <li>Every service signs in with a managed identity. Local keys are switched off.</li>
+      </ul>
+      <p class="stack">IoT Hub routing, Event Hubs, Azure Functions, Event Grid, Azure Monitor, Bicep</p>
+      <p><a class="btn fill" href="https://github.com/mohammadrafaykhan/azure-iot-telemetry-routing" target="_blank" rel="noopener"><img class="gh" src="assets/logos/github.svg" alt="">Code on GitHub</a></p></div>
+</article><article class="file" data-title="Two-way device control">
+  <div class="top"><i></i><i></i><i></i><span class="tab">device-control</span><span class="count">azure iot</span></div>
+  <div class="mid"><div class="canvas"><div class="layer">
+      <h4>What the device answered</h4>
+      <dl class="replies">
+        <div><dt>Send telemetry every 2 seconds</dt><dd>200 applied</dd></div>
+        <div><dt>Run diagnostics</dt><dd>200 done</dd></div>
+        <div><dt>Send telemetry every 0.1 seconds</dt><dd class="no">400 rejected</dd></div>
+        <div><dt>A command it doesn’t know</dt><dd class="no">404 unknown</dd></div>
+      </dl>
+    </div><div class="layer" hidden><img loading="lazy" class="arch" src="assets/arch-control.svg" alt="Device control: architecture"></div><div class="layer" hidden><img loading="lazy" class="run" src="assets/run-control.webp" alt="Device control: a setting applied in the live run"></div></div><div class="layers" role="group" aria-label="Two-way device control: choose a view"><p>Views</p><button type="button" data-l="0" aria-pressed="true">Results</button><button type="button" data-l="1" aria-pressed="false">Architecture</button><button type="button" data-l="2" aria-pressed="false">Live run</button></div></div>
+  <ul class="logos"><li><i><img src="assets/logos/iot-hub.svg" alt=""></i>IoT Hub</li><li><i><img src="assets/logos/key-vault.svg" alt=""></i>Key Vault</li><li><i><img src="assets/logos/bicep.svg" alt=""></i>Bicep</li><li><i><img src="assets/logos/python.svg" alt=""></i>Python</li></ul>
+  <div class="foot"><div><h3>Two-way device control</h3><p>Settings and commands down, telemetry up, every change acknowledged.</p></div><button type="button" class="open" aria-label="Open Two-way device control"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+  <div class="more" hidden>
+      
+      <p>The basics every IoT system rests on: telemetry up, and settings, commands and messages down, with each change acknowledged or rejected by the device.</p>
+      <ul>
+        <li>Unsafe settings are refused by the device, which keeps its last good value.</li>
+        <li>Devices use X.509 certificates, and operators sign in with Entra ID.</li>
+        <li>Runs on the free IoT Hub tier, with one script to deploy and one to remove it.</li>
+      </ul>
+      <p class="stack">IoT Hub, device twins, direct methods, Key Vault, Bicep, Python</p>
+      <p><a class="btn fill" href="https://github.com/mohammadrafaykhan/azure-iot-device-control" target="_blank" rel="noopener"><img class="gh" src="assets/logos/github.svg" alt="">Code on GitHub</a></p></div>
+</article><article class="file" data-title="Earlier vision work">
+  <div class="top"><i></i><i></i><i></i><span class="tab">earlier-vision</span><span class="count">vision</span></div>
+  <div class="mid"><div class="canvas"><div class="layer"><h4>Leaf detection, mAP@0.5</h4><div class="bars"><p>YOLOv5s</p><div><i style="--w:89%">0.890</i></div><p>YOLOv7</p><div><i style="--w:89.2%">0.892</i></div><p>YOLOv8s</p><div><i class="b" style="--w:89.9%">0.899</i></div></div><p class="note">Validation set of 14 images with 108 labelled leaves.</p></div><div class="layer" hidden><h4>Udacity Computer Vision Nanodegree</h4><dl class="replies"><div><dt>Facial keypoints</dt><dd>PyTorch, OpenCV</dd></div><div><dt>Image captioning</dt><dd>ResNet-50, LSTM</dd></div><div><dt>Graph SLAM</dt><dd>NumPy</dd></div></dl></div></div><div class="layers" role="group" aria-label="Earlier vision work: choose a view"><p>Views</p><button type="button" data-l="0" aria-pressed="true">YOLO study</button><button type="button" data-l="1" aria-pressed="false">Nanodegree</button></div></div>
+  <ul class="logos"><li><i><img src="assets/logos/yolo.svg" alt=""></i>YOLO</li><li><i><img src="assets/logos/pytorch.svg" alt=""></i>PyTorch</li><li><i><img src="assets/logos/opencv.svg" alt=""></i>OpenCV</li><li><i><img src="assets/logos/python.svg" alt=""></i>Python</li></ul>
+  <div class="foot"><div><h3>Earlier vision work</h3><p>Object detection, facial keypoints, image captioning and graph SLAM.</p></div><button type="button" class="open" aria-label="Open Earlier vision work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+  <div class="more" hidden><p>Three YOLO generations trained on the same mango leaf dataset to compare them, and three projects built for the Udacity Computer Vision Nanodegree.</p><p><a href="https://github.com/mohammadrafaykhan/Research-Paper" target="_blank" rel="noopener">Mango leaf study on GitHub</a></p><p><a class="btn fill" href="https://github.com/mohammadrafaykhan/Computer-Vision-Projects" target="_blank" rel="noopener"><img class="gh" src="assets/logos/github.svg" alt="">Code on GitHub</a></p></div>
+</article></div>
+</section>
+<section class="case" id="case">
+  <div><p class="eyebrow">Case study: fleet provisioning</p><h2>The live run that <em>stopped my own fleet.</em></h2>
+  <p>All the tests passed. Then, 2 hours and 12 minutes into a real deployment, every device went silent. Five devices reporting every 5 seconds had used up the hub’s daily message quota, and Azure was refusing them.</p>
+  <p>I set a safe default interval, taught devices to treat refusals as recoverable and back off, and wrote regression tests for it.</p></div>
+  <div class="quota" role="img" aria-label="Messages per day: 86,400 before the fix, 8,000 allowed, 7,200 after the fix">
+    <p>Messages a day, five devices</p>
+    <div class="q over"><b>86,400</b><span>before the fix</span></div>
+    <div class="q cap"><b>8,000</b><span>allowed by the free hub</span></div>
+    <div class="q good"><b>7,200</b><span>after the fix</span></div>
+  </div>
+
+</section>
+<section id="background"><p class="eyebrow">Background</p><h2>Beyond the <em>code.</em></h2>
+  <figure class="quote"><blockquote>“His solutions were always practical and well thought out.”</blockquote><figcaption><b>René Reimann</b><span>Worked with me for over three years on a German Industry 4.0 research project, connecting battery storage and power converters to Microsoft Azure.</span><a href="https://www.linkedin.com/in/mohammadrafaykhan" target="_blank" rel="noopener">Read it in full on LinkedIn</a></figcaption></figure>
+  <div class="grid three">
+    <div><p class="kind">Published research</p><h3>Mango Farming Optimization With AI</h3><p>Co-author. A new image dataset for mango health, tested on three YOLO generations. IEEE ICCIT 2023, pages 384–390.</p><a href="https://doi.org/10.1109/ICCIT58132.2023.10273915" target="_blank" rel="noopener">Read the paper</a></div>
+    <div><p class="kind">Education</p><h3>NED University of Engineering and Technology</h3><p>Bachelor of Engineering in Electronics, Karachi, 2016–2020.</p></div>
+    <div><p class="kind">Certificates</p><h3>Vision and machine learning</h3><ul>
+      <li><a href="https://www.udacity.com/certificate/KFH9RDHP" target="_blank" rel="noopener">Computer Vision Nanodegree</a><span>Udacity, 2020</span></li>
+      <li><a href="https://www.coursera.org/account/accomplishments/verify/6TN9HUKZNA3V" target="_blank" rel="noopener">Computer Vision Basics</a><span>University at Buffalo, 2023</span></li>
+      <li><a href="https://www.coursera.org/account/accomplishments/verify/GXZEV7QQVSH7" target="_blank" rel="noopener">Supervised Machine Learning</a><span>Stanford University, 2023</span></li>
+      <li><a href="https://www.udacity.com/certificate/NSXAUX3K" target="_blank" rel="noopener">AWS Machine Learning Foundations</a><span>Udacity, 2022</span></li></ul></div>
+  </div></section>
+<section id="roles"><p class="eyebrow">Roles</p><h2>Where I fit <em>on your team.</em></h2><div class="grid">
+    <div><h3>Azure IoT Engineer</h3><p>Device identity, provisioning, twins, routing and edge deployments, from the first certificate to the alert in the operator’s hands.</p><a href="https://github.com/mohammadrafaykhan/Azure-IoT-Projects" target="_blank" rel="noopener">See the Azure IoT series</a></div>
+    <div><h3>Computer Vision Engineer</h3><p>Anomaly detection, object detection, honest evaluation, and models optimised to run on the hardware you already own.</p><a href="https://github.com/mohammadrafaykhan/Computer-Vision-Projects" target="_blank" rel="noopener">See the vision projects</a></div>
+    <div><h3>Forward Deployed Engineer</h3><p>I work across device, cloud, model and operator tool, find what breaks in the real environment, and leave behind something others can run.</p><a href="https://github.com/mohammadrafaykhan/azure-iot-edge-ml#verified-live" target="_blank" rel="noopener">Read a live run report</a></div>
+    <div><h3>Azure Solutions Architect</h3><p>Designs with the trade-offs written down: least-privilege access, managed identities, cost per day, and infrastructure as code.</p><a href="https://github.com/mohammadrafaykhan/azure-iot-telemetry-routing/tree/HEAD/docs/adr" target="_blank" rel="noopener">Read architecture decisions</a></div>
+  </div></section>
+<section class="engage" id="engage"><p class="eyebrow">Hire me</p><h2>Five ways to <em>work together.</em></h2><ul id="ways">
+    <li><h3>Full-time role</h3><p>Join your team as an IoT, vision, forward deployed or solutions engineer.</p><a data-s="Full-time role">Discuss a role</a></li>
+    <li><h3>Contract</h3><p>Add hands-on Azure IoT or vision capacity for a fixed period.</p><a data-s="Contract role">Discuss a contract</a></li>
+    <li><h3>Freelance project</h3><p>A defined outcome, such as a device onboarding flow, an alerting pipeline or an inspection prototype.</p><a data-s="Freelance project">Describe a project</a></li>
+    <li><h3>Consulting</h3><p>A review of your IoT architecture, device security, edge ML plan or model evaluation.</p><a data-s="Consulting">Ask for a review</a></li>
+    <li><h3>Research collaboration</h3><p>Applied work in anomaly detection, object detection, edge inference or industrial IoT.</p><a data-s="Research collaboration">Propose a topic</a></li>
+  </ul></section>
+<section class="skills"><p class="eyebrow">Skills</p><h2>From the device <em>to the cloud.</em></h2><dl>
+    <div><dt>Azure</dt><dd><ul class="logos"><li><i><img src="assets/logos/iot-hub.svg" alt=""></i>IoT Hub</li><li><i><img src="assets/logos/iot-edge.svg" alt=""></i>IoT Edge</li><li><i><img src="assets/logos/dps.svg" alt=""></i>Device Provisioning Service</li><li><i><img src="assets/logos/functions.svg" alt=""></i>Azure Functions</li><li><i><img src="assets/logos/event-hubs.svg" alt=""></i>Event Hubs</li><li><i><img src="assets/logos/event-grid.svg" alt=""></i>Event Grid</li><li><i><img src="assets/logos/storage.svg" alt=""></i>Storage</li><li><i><img src="assets/logos/container-registry.svg" alt=""></i>Container Registry</li><li><i><img src="assets/logos/monitor.svg" alt=""></i>Azure Monitor</li><li><i><img src="assets/logos/stream-analytics.svg" alt=""></i>Stream Analytics</li><li><i><img src="assets/logos/azure-sql.svg" alt=""></i>Azure SQL</li><li><i><img src="assets/logos/digital-twins.svg" alt=""></i>Digital twins (DTDL)</li><li><i><img src="assets/logos/container-apps.svg" alt=""></i>Container Apps</li></ul></dd></div>
+    <div><dt>Vision and ML</dt><dd><ul class="logos"><li><i><img src="assets/logos/pytorch.svg" alt=""></i>PyTorch</li><li><i><img src="assets/logos/opencv.svg" alt=""></i>OpenCV</li><li><i><img src="assets/logos/yolo.svg" alt=""></i>YOLO</li><li><i><img src="assets/logos/scikitlearn.svg" alt=""></i>scikit-learn</li><li><i><img src="assets/logos/onnx.svg" alt=""></i>ONNX Runtime</li><li><i class="wide"><img src="assets/logos/openvino.svg" alt="OpenVINO"></i></li><li><i><img src="assets/logos/patchcore.svg" alt=""></i>PatchCore anomaly detection</li><li><i><img src="assets/logos/int8.svg" alt=""></i>INT8 quantisation</li></ul></dd></div>
+    <div><dt>Engineering</dt><dd><ul class="logos"><li><i><img src="assets/logos/python.svg" alt=""></i>Python</li><li><i><img src="assets/logos/bicep.svg" alt=""></i>Bicep</li><li><i><img src="assets/logos/docker.svg" alt=""></i>Docker</li><li><i><img src="assets/logos/fastapi.svg" alt=""></i>FastAPI</li><li><i><img src="assets/logos/githubactions.svg" alt=""></i>GitHub Actions</li><li><i><img src="assets/logos/pytest.svg" alt=""></i>pytest</li><li><i><img src="assets/logos/powershell.svg" alt=""></i>PowerShell</li><li><i><img src="assets/logos/linux.svg" alt=""></i>Linux</li><li><i><img src="assets/logos/dotnet.svg" alt=""></i>.NET</li><li><i><img src="assets/logos/blazor.svg" alt=""></i>Blazor</li><li><i><img src="assets/logos/mqtt.svg" alt=""></i>MQTT</li><li><i><img src="assets/logos/plc.svg" alt=""></i>Beckhoff TwinCAT PLC integration</li></ul></dd></div>
+    <div><dt>Security</dt><dd><ul class="logos"><li><i><img src="assets/logos/key-vault.svg" alt=""></i>Key Vault</li><li><i><img src="assets/logos/managed-identity.svg" alt=""></i>Managed Identities</li><li><i><img src="assets/logos/entra-id.svg" alt=""></i>Entra ID</li><li><i><img src="assets/logos/x509.svg" alt=""></i>X.509 certificates</li><li><i><img src="assets/logos/rbac.svg" alt=""></i>Role-based access</li><li><i><img src="assets/logos/cert-rotation.svg" alt=""></i>Certificate rotation and revocation</li></ul></dd></div>
+  </dl></section>
+<section class="contact" id="contact">
+  <p class="eyebrow">Contact</p><h2>Let’s build a system <em>you can rely on.</em></h2>
+  <p>Tell me what you’re building, or send the job description.</p>
+  <div class="actions"><a class="btn fill" href="mailto:mohammadrafaykhan7@gmail.com">Email me</a><button class="btn line" type="button" id="copy">Copy email</button><a class="btn line" href="https://www.linkedin.com/in/mohammadrafaykhan" target="_blank" rel="noopener"><img class="gh" src="assets/logos/linkedin.svg" alt="">LinkedIn</a><a class="btn line" href="https://github.com/mohammadrafaykhan" target="_blank" rel="noopener"><img class="gh" src="assets/logos/github.svg" alt="">GitHub</a></div>
+  <p class="addr">mohammadrafaykhan7@gmail.com</p>
+</section>
+</main>
+<footer>
+  <p>Mohammad Rafay Khan, <a href="https://www.linkedin.com/in/mohammadrafaykhan" target="_blank" rel="noopener">LinkedIn</a>, <a href="https://github.com/mohammadrafaykhan" target="_blank" rel="noopener">GitHub</a></p>
+  <p>Circuit board photos: <a href="https://github.com/amazon-science/spot-diff" target="_blank" rel="noopener">VisA dataset</a>, Zou et al., Amazon, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Heatmaps added by my model. Product names and logos belong to their owners.</p>
+</footer>
+<dialog id="view" aria-labelledby="view-t"><div class="dlg-head"><h2 id="view-t"></h2><button type="button" class="btn line" id="close">Close</button></div><div class="dlg-body" id="view-b"></div></dialog>
+<script src="main.js"></script>
+</body>
+</html>
