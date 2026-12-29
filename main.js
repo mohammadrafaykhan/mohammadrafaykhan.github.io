@@ -1,5 +1,5 @@
 {
-const EMAIL = 'mohammadrafaykhan7@gmail.com'; // also appears in the contact section of index.html
+const EMAIL = 'mohammadrafaykhan7@gmail.com'; // also in the Email me link in index.html
 const $ = id => document.getElementById(id);
 
 // Hero: compare the photo with the model's heatmap
@@ -10,7 +10,7 @@ const boards = {
 };
 const stage = document.querySelector('.stage');
 $('slide').addEventListener('input', e => stage.style.setProperty('--x', e.target.value + '%'));
-const picks = document.querySelectorAll('.picks button');
+const picks = document.querySelectorAll('#inspect .picks button');
 picks.forEach(b => b.addEventListener('click', () => {
   const k = b.dataset.k, [score, what] = boards[k];
   picks.forEach(p => p.setAttribute('aria-pressed', p === b));
@@ -27,9 +27,11 @@ document.querySelectorAll('#ways a').forEach(a => {
 });
 $('copy').addEventListener('click', async e => {
   const b = e.currentTarget;
-  try { await navigator.clipboard.writeText(EMAIL); b.textContent = 'Copied'; }
-  catch { b.textContent = 'Select the address to copy'; }
-  setTimeout(() => { b.textContent = 'Copy email'; }, 2500);
+  let ok = true;
+  try { await navigator.clipboard.writeText(EMAIL); } catch { ok = false; }
+  b.classList.toggle('done', ok);
+  $('said').textContent = ok ? 'Email address copied' : EMAIL;
+  if (ok) setTimeout(() => { b.classList.remove('done'); $('said').textContent = ''; }, 2500);
 });
 
 // Work files: switch layers, or open the whole project
@@ -62,7 +64,122 @@ document.querySelectorAll('.file').forEach(f => {
 $('close').addEventListener('click', () => view.close());
 view.addEventListener('click', e => { if (e.target === view) view.close(); });
 
+// Image viewer: zoom, drag to move, full screen
+const zoom = $('zoom'), zs = $('z-stage'), zi = $('z-img');
+document.querySelectorAll('.layer img').forEach(i => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'grow'; b.title = 'Enlarge image';
+  b.setAttribute('aria-label', 'Enlarge image: ' + i.alt);
+  b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>';
+  i.after(b);
+});
+let scale = 1, base = 1;
+const fit = () => { base = Math.min((zs.clientWidth - 32) / zi.naturalWidth, (zs.clientHeight - 32) / zi.naturalHeight); };
+function setScale(next, x = zs.clientWidth / 2, y = zs.clientHeight / 2) {
+  next = Math.min(8, Math.max(1, next));
+  // keep the point under the pointer in place
+  const a = zi.getBoundingClientRect(), s = zs.getBoundingClientRect();
+  const fx = (s.left + x - a.left) / (a.width || 1), fy = (s.top + y - a.top) / (a.height || 1);
+  scale = next;
+  zi.style.width = zi.naturalWidth * base * scale + 'px';
+  const n = zi.getBoundingClientRect();
+  zs.scrollLeft += n.left + fx * n.width - s.left - x;
+  zs.scrollTop += n.top + fy * n.height - s.top - y;
+  $('z-fit').textContent = Math.round(scale * 100) + '%';
+  $('z-out').disabled = scale <= 1; $('z-in').disabled = scale >= 8;
+  zs.classList.toggle('big', scale > 1);
+}
+document.addEventListener('click', async e => {
+  const t = e.target.closest('.grow, .layer img, .block img');
+  if (!t) return;
+  const src = t.matches('img') ? t : t.previousElementSibling;
+  zi.src = src.getAttribute('src'); zi.alt = src.alt;
+  $('zoom-t').textContent = src.alt; $('z-tab').href = zi.src;
+  zoom.showModal();
+  try { await zi.decode(); } catch {}
+  fit(); setScale(1); zs.focus();
+});
+$('z-in').addEventListener('click', () => setScale(scale * 1.4));
+$('z-out').addEventListener('click', () => setScale(scale / 1.4));
+$('z-fit').addEventListener('click', () => { fit(); setScale(1); });
+$('z-close').addEventListener('click', () => zoom.close());
+zoom.addEventListener('close', () => { if (document.fullscreenElement) document.exitFullscreen(); });
+if (document.fullscreenEnabled) $('z-full').addEventListener('click', () => document.fullscreenElement ? document.exitFullscreen() : $('z-wrap').requestFullscreen());
+else $('z-full').hidden = true;
+zs.addEventListener('wheel', e => {
+  e.preventDefault();
+  const s = zs.getBoundingClientRect();
+  setScale(scale * Math.exp(-e.deltaY * .0015), e.clientX - s.left, e.clientY - s.top);
+}, { passive: false });
+zs.addEventListener('dblclick', e => {
+  const s = zs.getBoundingClientRect();
+  setScale(scale > 1 ? 1 : 2.5, e.clientX - s.left, e.clientY - s.top);
+});
+zoom.addEventListener('keydown', e => {
+  if (e.key === '+' || e.key === '=') setScale(scale * 1.4);
+  else if (e.key === '-') setScale(scale / 1.4);
+  else if (e.key === '0') setScale(1);
+});
+new ResizeObserver(() => { if (zoom.open && zi.naturalWidth) { fit(); setScale(scale); } }).observe(zs);
+
+// Drag with the mouse; touch screens already scroll by themselves
+function drag(box, end) {
+  let from = null;
+  box.addEventListener('pointerdown', e => {
+    if (e.pointerType !== 'mouse' || e.button || e.target.closest('button, a')) return;
+    from = { x: e.clientX, y: e.clientY, l: box.scrollLeft, t: box.scrollTop };
+    box.setPointerCapture(e.pointerId);
+    e.preventDefault();
+    box.classList.add('drag');
+  });
+  box.addEventListener('pointermove', e => {
+    if (!from) return;
+    box.scrollLeft = from.l - (e.clientX - from.x); box.scrollTop = from.t - (e.clientY - from.y);
+  });
+  const stop = e => { if (!from) return; const dx = e.clientX - from.x; from = null; if (end) end(dx); box.classList.remove('drag'); };
+  box.addEventListener('pointerup', stop); box.addEventListener('pointercancel', stop);
+}
+drag(zs);
+
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Case studies: arrows, names, swipe or drag
+const track = $('track'), slides = [...track.children], names = [...document.querySelectorAll('.names button')];
+let now = 0, goal = null;
+const mark = i => {
+  now = i;
+  names.forEach((b, j) => b.setAttribute('aria-pressed', i === j));
+  const row = names[i].parentElement;
+  row.scrollLeft = names[i].offsetLeft - row.offsetLeft - (row.clientWidth - names[i].offsetWidth) / 2;
+  $('at').textContent = `${i + 1} of ${slides.length}`;
+  $('prev').disabled = i === 0; $('next').disabled = i === slides.length - 1;
+};
+const go = i => {
+  i = Math.min(slides.length - 1, Math.max(0, i));
+  goal = i; mark(i);
+  track.scrollTo({ left: slides[i].offsetLeft - slides[0].offsetLeft, behavior: calm ? 'auto' : 'smooth' });
+};
+mark(0);
+$('prev').addEventListener('click', () => go(now - 1));
+$('next').addEventListener('click', () => go(now + 1));
+names.forEach((b, i) => b.addEventListener('click', () => go(i)));
+track.addEventListener('scroll', () => {
+  const at = track.scrollLeft / (slides[1].offsetLeft - slides[0].offsetLeft), i = Math.round(at);
+  if (goal !== null) { if (Math.abs(at - goal) < .01) goal = null; return; }
+  if (i !== now) mark(i);
+}, { passive: true });
+for (const t of ['pointerdown', 'wheel']) track.addEventListener(t, () => { goal = null; }, { passive: true, capture: true });
+track.addEventListener('keydown', e => {
+  if (e.target !== track) return;
+  if (e.key === 'ArrowRight') { e.preventDefault(); go(now + 1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); go(now - 1); }
+});
+let dragFrom = 0;
+track.addEventListener('pointerdown', () => { dragFrom = now; }, true);
+drag(track, dx => go(Math.abs(dx) > 60 ? dragFrom - Math.sign(dx) : dragFrom));
+document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => {
+  document.querySelector(`.file[data-title="${b.dataset.open}"] .open`).click();
+}));
 
 // Rotating list of services
 const services = ['Device provisioning', 'Edge ML', 'Visual inspection', 'Telemetry and alerting', 'Azure architecture'];

@@ -127,7 +127,6 @@
   <text x="950" y="509" class="s">root CA on DPS and hub</text>
   <text x="950" y="527" class="s">RBAC: DPS Data Contributor,</text>
   <text x="950" y="545" class="s">IoT Hub Data Contributor</text>
-  <text x="950" y="571" class="s">teardown.ps1 removes everything</text>
 
   <line x1="933" y1="210" x2="837" y2="210" class="blue" marker-end="url(#mBlue)"/>
   <text x="885" y="200" text-anchor="middle" class="s" fill="#0078D4" font-weight="700">REST</text>
