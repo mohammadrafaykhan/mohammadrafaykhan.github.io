@@ -41,8 +41,10 @@ document.querySelectorAll('.file').forEach(f => {
   tabs.forEach((b, i) => b.addEventListener('click', () => {
     tabs.forEach(t => t.setAttribute('aria-pressed', t === b));
     layers.forEach((l, j) => { l.hidden = i !== j; });
+    f.querySelectorAll('video').forEach(v => v.pause());
   }));
   f.querySelector('.open').addEventListener('click', () => {
+    f.querySelectorAll('video').forEach(v => v.pause());
     const intro = document.createElement('div');
     intro.className = 'intro';
     intro.append(...f.querySelector('.more').cloneNode(true).childNodes);
@@ -53,6 +55,7 @@ document.querySelectorAll('.file').forEach(f => {
       d.className = 'block';
       d.append(...l.cloneNode(true).childNodes);
       d.querySelectorAll('img').forEach(i => { i.loading = 'eager'; });
+      d.querySelectorAll('video').forEach(v => { v.muted = true; });
       return d;
     });
     $('view-t').textContent = f.dataset.title;
@@ -62,6 +65,7 @@ document.querySelectorAll('.file').forEach(f => {
   });
 });
 $('close').addEventListener('click', () => view.close());
+view.addEventListener('close', () => view.querySelectorAll('video').forEach(v => v.pause()));
 view.addEventListener('click', e => { if (e.target === view) view.close(); });
 
 // Image viewer: zoom, drag to move, full screen
